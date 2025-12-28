@@ -1,5 +1,5 @@
-import { useReducer, useState } from "react";
-import { type CompProps, type Action, type StateApi } from "./dataApi";
+import { useReducer } from "react";
+import { type CompProps, type Action } from "./dataApi";
 export const Reducer = (state: { name: String; age: String }, action: Action) => {
   let { type, payload } = action;
   switch (type) {
